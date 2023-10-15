@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /c/Users/micha/Documents/GitHub/Michael2150 add -A)",
+      "Bash(git -C /c/Users/micha/Documents/GitHub/Michael2150 commit -m ' *)"
+    ]
+  }
+}
