@@ -36,17 +36,6 @@ Full Stack Software Engineer at Eureka Information Systems (part of Mandata Grou
 
 ---
 
-### :rocket: Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Sun Life Financial: Mobile App](https://michael-gerber.dev/projects/sun-life) | Final year project in collaboration with Sun Life Financial - improved an existing mobile app for one of Canada's largest insurance providers | Flutter, Dart |
-| [Rust Key-Value Database](https://github.com/Michael2150/Rust-Key-Value-Database) | Lightweight in-memory key-value DB with no external dependencies - REPL interface, write-ahead log, and TTL key expiry | Rust, Cargo |
-| [Cave Boi](https://michael2150.itch.io/cave-boi) | 2D platformer built for a game dev college module with custom physics, collision detection, and enemy AI | Unity, C# |
-| [Snake](https://michael-gerber.dev/snake) | 3D Snake rebuilt with Three.js - proper lighting, shadows, high-score counter, and mobile controls | Three.js, TypeScript |
-
----
-
 ### :man_student: Education
 - South East Technological University - BSc (Honours) Computer Science (2020-2024)
 
